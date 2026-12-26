@@ -1,6 +1,6 @@
 [package]
 name = "sparql-ast"
-version = "0.0.1"
+version = "0.0.2"
 description = "Typed abstract syntax tree for SPARQL 1.2 statements: names, IRIs, prologue and statement kinds"
 authors = ["Jacobus Geluk <jacobus.geluk@dataroad.com>"]
 edition = "2024"
